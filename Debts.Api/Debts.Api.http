@@ -1,0 +1,6 @@
+@Debts.Api_HostAddress = http://localhost:5001
+
+GET {{Debts.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
